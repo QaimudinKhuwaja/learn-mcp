@@ -13,7 +13,7 @@ All required tools are installed and Node.js meets the minimum version 24 requir
 
 | Check | Passed? | What I read |
 |-------|---------|-------------|
-| 1. Git and GitHub | Pending | Will update after commit, tag and push |
+| 1. Git and GitHub | Yes | Nothing, passed the test |
 | 2. The terminal | Yes | Nothing, passed the test |
 | 3. Reading TypeScript | Yes | Nothing, passed the test  |
 | 4. HTTP, JSON and APIs | Yes | Nothing, passed the test |
