@@ -1,0 +1,5 @@
+# Environment variables for local development
+# Copy this file to .dev.vars and fill in your values
+# .dev.vars is git-ignored and should never be committed
+
+# (No secrets needed for step 01)
