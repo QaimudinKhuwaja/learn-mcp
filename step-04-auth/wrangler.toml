@@ -1,0 +1,19 @@
+name = "learn-mcp-step-04"
+main = "src/index.ts"
+compatibility_date = "2026-12-03"
+
+[alias]
+"zod/v4" = "zod"
+
+[[kv_namespaces]]
+binding = "NOTES"
+id = "bdf50ffd85f94f088fd10b96463b5e59"
+
+[[d1_databases]]
+binding = "AUTH_DB"
+database_name = "learn-mcp-step-04-auth"
+database_id = "7e44c349-296f-4461-b3fc-5b9665c7f457"
+
+
+[observability]
+enabled = true
