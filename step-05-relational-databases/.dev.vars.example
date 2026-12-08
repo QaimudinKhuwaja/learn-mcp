@@ -1,0 +1,15 @@
+# Environment variables for local development
+# Copy this file to .dev.vars and fill in your values
+# .dev.vars is git-ignored and should never be committed
+
+# Better Auth secret key (generate with: openssl rand -base64 32)
+BETTER_AUTH_SECRET=your-secret-key-here
+
+# Better Auth base URL (local development)
+BETTER_AUTH_URL=http://localhost:8787
+
+# Neon Postgres connection string for business data (dev branch)
+DATABASE_URL=postgres://user:password@ep-xxx.us-east-2.aws.neon.tech/dbname
+
+# Neon Postgres connection string for test database (test branch)
+TEST_DATABASE_URL=postgres://user:password@ep-xxx.us-east-2.aws.neon.tech/dbname
