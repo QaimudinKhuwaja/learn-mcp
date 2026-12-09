@@ -156,17 +156,19 @@ erDiagram
 ---
 
 ## Practice:
-
+ 1 C, 2 A, 3 D, 4 B, 5 A, 6 C, 7 B, 8 D, 9 A, 10 C, 11 D, 12 C, 13 B, 14 B, 15 A
 ---
 
-## Reflection
+## Reflection:
 
-**What I learned:**
+What I learned:
 
+I learned how to design a relational database, create tables, and connect them using primary keys and foreign keys. I also learned about 1NF, 2NF, and 3NF, and why database normalization is important.
 
+What was hard and how I got past it:
 
-**What was hard and how I got past it:**
+Setting up the database, fixing errors, and connecting the MCP server was challenging. I solved these problems by checking errors, debugging the code, and testing step by step.
 
+What I will learn next on my own:
 
-
-**What I will learn next on my own:**
+I will learn more about SQL queries, database relationships, joins, and how to build better database-powered applications.
