@@ -1,0 +1,21 @@
+name = "learn-mcp-step-06"
+main = "src/index.ts"
+compatibility_date = "2026-12-06"
+compatibility_flags = ["nodejs_compat"]
+
+[alias]
+"zod/v4" = "zod"
+
+[[d1_databases]]
+binding = "AUTH_DB"
+database_name = "learn-mcp-step-06-auth"
+database_id = "134397ab-5cd8-4225-a1c0-d9a826a573bc"
+
+[[hyperdrive]]
+binding = "HYPERDRIVE"
+id = "5a5936c397984d5c87858b0e1ab7d602"
+
+[observability]
+enabled = true
+
+
